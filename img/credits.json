@@ -1,0 +1,122 @@
+[
+  {
+    "id": "martillo",
+    "file": "martillo.jpg",
+    "title": "File:Claw hammer-1.jpg",
+    "artist": "Shakespeare at en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Claw_hammer-1.jpg"
+  },
+  {
+    "id": "destornillador",
+    "file": "destornillador.jpg",
+    "title": "File:Black screwdriver.png",
+    "artist": "多多123",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_screwdriver.png"
+  },
+  {
+    "id": "llave",
+    "file": "llave.jpg",
+    "title": "File:2023 Klucz nastawny.jpg",
+    "artist": "Jacek Halicki",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2023_Klucz_nastawny.jpg"
+  },
+  {
+    "id": "cinta",
+    "file": "cinta.jpg",
+    "title": "File:B&Q Tape Measure.jpg",
+    "artist": "多多123",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:B%26Q_Tape_Measure.jpg"
+  },
+  {
+    "id": "taladro",
+    "file": "taladro.jpg",
+    "title": "File:Cordless drill Metabo BS 14,4 Li.JPG",
+    "artist": "Загрузкафайла",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cordless_drill_Metabo_BS_14,4_Li.JPG"
+  },
+  {
+    "id": "alicates",
+    "file": "alicates.jpg",
+    "title": "File:Locking pliers.jpg",
+    "artist": "",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Locking_pliers.jpg"
+  },
+  {
+    "id": "rodillo",
+    "file": "rodillo.jpg",
+    "title": "File:Paint-roller (23956075297).jpg",
+    "artist": "r. nial bradshaw",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paint-roller_(23956075297).jpg"
+  },
+  {
+    "id": "lija",
+    "file": "lija.jpg",
+    "title": "File:Schleifpapier verschiedene Sorten.jpg",
+    "artist": "Simon Eugster – Simon / ?! 12:43, 14 May 2008 (UTC)",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schleifpapier_verschiedene_Sorten.jpg"
+  },
+  {
+    "id": "teflon",
+    "file": "teflon.jpg",
+    "title": "File:PTFE Rolls.png",
+    "artist": "Kees08",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:PTFE_Rolls.png"
+  },
+  {
+    "id": "foco",
+    "file": "foco.jpg",
+    "title": "File:Led light bulb - led lamp 2.png",
+    "artist": "Tommaso.sansone91",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Led_light_bulb_-_led_lamp_2.png"
+  },
+  {
+    "id": "extension",
+    "file": "extension.jpg",
+    "title": "File:Europlug extension cord.jpg",
+    "artist": "Peter Lebbing",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Europlug_extension_cord.jpg"
+  },
+  {
+    "id": "candado",
+    "file": "candado.jpg",
+    "title": "File:Brass padlock with key.jpg",
+    "artist": "Shillings1005",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brass_padlock_with_key.jpg"
+  },
+  {
+    "id": "guantes",
+    "file": "guantes.jpg",
+    "title": "File:Leather work gloves composite P1010224 copy.jpg",
+    "artist": "el cajon yacht club",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Leather_work_gloves_composite_P1010224_copy.jpg"
+  },
+  {
+    "id": "gafas",
+    "file": "gafas.jpg",
+    "title": "File:ACE Didymium Glasses RX-1205-BK Z87+.JPG",
+    "artist": "Карма2",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ACE_Didymium_Glasses_RX-1205-BK_Z87%2B.JPG"
+  },
+  {
+    "id": "silicon",
+    "file": "silicon.jpg",
+    "title": "File:Silicone sealant 02.jpg",
+    "artist": "Vis M",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Silicone_sealant_02.jpg"
+  }
+]

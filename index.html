@@ -1,0 +1,1686 @@
+<!doctype html>
+<html lang="es-DO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferretería Norte — Catálogo con precios y códigos</title>
+<meta name="description" content="Catálogo de ferretería con 15 artículos, código de producto y precio en DOP. Busca por nombre o código: herramientas, pintura, plomería, eléctrico y seguridad.">
+<meta name="theme-color" content="#f3eee4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23191510'/%3E%3Cpath d='M14 50V14h9v36zm11-36h22v8H25zm0 14h17v8H25z' fill='%23f3eee4'/%3E%3Crect x='45' y='13' width='8' height='8' rx='2' fill='%23b23a0b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    --paper: #f3eee4;
+    --paper-2: #eae2d3;
+    --surface: #fffdf8;
+    --media: #fbf8f1;
+    --ink: #191510;
+    --muted: #6a6155;
+    --line: #d9cfbe;
+    --line-strong: #b6a892;
+    --accent: #b23a0b;
+    --accent-deep: #8a2d08;
+    --accent-soft: #f6e2d6;
+    --ok: #2f6b46;
+    --shadow: 0 1px 0 rgba(25, 21, 16, 0.04), 0 18px 40px -26px rgba(25, 21, 16, 0.45);
+    --r-sm: 10px;
+    --r: 16px;
+    --r-lg: 24px;
+    --font-display: "Archivo", "Segoe UI", system-ui, sans-serif;
+    --font-body: "Archivo", "Segoe UI", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", monospace;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    color-scheme: light;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: auto; }
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  img { max-width: 100%; height: auto; }
+  a { color: var(--accent-deep); text-underline-offset: 3px; }
+  ::selection { background: var(--accent); color: #fff; }
+
+  .wrap {
+    width: 100%;
+    max-width: 1220px;
+    margin-inline: auto;
+    padding-inline: clamp(16px, 4vw, 40px);
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    white-space: nowrap;
+    clip-path: inset(50%);
+  }
+
+  .skip {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 200;
+    transform: translateY(-220%);
+    background: var(--ink);
+    color: var(--paper);
+    padding: 11px 18px;
+    border-radius: 10px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.18s var(--ease);
+  }
+  .skip:focus { transform: none; outline: 3px solid var(--accent); outline-offset: 3px; }
+
+  /* ---------- Masthead ---------- */
+  .masthead {
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+    background:
+      radial-gradient(120% 130% at 88% -10%, #fff8ec 0%, rgba(255, 248, 236, 0) 58%),
+      var(--paper);
+    padding-block: clamp(22px, 5vw, 52px) clamp(26px, 5vw, 46px);
+  }
+  .masthead::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(25, 21, 16, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(25, 21, 16, 0.05) 1px, transparent 1px);
+    background-size: 46px 46px;
+    -webkit-mask-image: radial-gradient(130% 110% at 100% 0%, #000 18%, transparent 74%);
+    mask-image: radial-gradient(130% 110% at 100% 0%, #000 18%, transparent 74%);
+    pointer-events: none;
+  }
+  .masthead .wrap { position: relative; z-index: 1; }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: clamp(26px, 5vw, 46px);
+  }
+  .brand__mark {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    flex: none;
+    border-radius: 12px;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--font-mono);
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+  }
+  .brand__mark::after {
+    content: "";
+    position: absolute;
+    top: -3px;
+    right: -3px;
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    background: var(--accent);
+    box-shadow: 0 0 0 3px var(--paper);
+  }
+  .brand__text strong {
+    display: block;
+    font-size: 1.02rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+  }
+  .brand__text span {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+    margin-top: 2px;
+  }
+
+  .eyebrow {
+    margin: 0 0 14px;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent-deep);
+  }
+  .masthead h1 {
+    margin: 0 0 18px;
+    max-width: 20ch;
+    font-size: clamp(2.35rem, 6.6vw, 4.7rem);
+    font-weight: 900;
+    line-height: 0.94;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+  .masthead h1 em {
+    display: block;
+    font-style: normal;
+    color: var(--accent);
+  }
+  .lede {
+    margin: 0 0 clamp(24px, 4vw, 34px);
+    max-width: 58ch;
+    color: var(--muted);
+    font-size: clamp(1rem, 1.6vw, 1.1rem);
+  }
+
+  .stats {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+    padding-top: 18px;
+    border-top: 1px solid var(--line-strong);
+  }
+  .stats > div {
+    padding-right: clamp(16px, 3.2vw, 34px);
+    margin-right: clamp(16px, 3.2vw, 34px);
+    border-right: 1px solid var(--line);
+  }
+  .stats > div:last-child { border-right: 0; margin-right: 0; padding-right: 0; }
+  .stats dt {
+    font-size: 0.8125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .stats dd {
+    margin: 2px 0 0;
+    font-size: clamp(1.3rem, 2.6vw, 1.7rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  /* ---------- Toolbar ---------- */
+  .toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(243, 238, 228, 0.94);
+    border-bottom: 1px solid var(--line-strong);
+    -webkit-backdrop-filter: blur(12px) saturate(1.1);
+    backdrop-filter: blur(12px) saturate(1.1);
+  }
+  .toolbar__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 16px;
+    padding-block: 12px 4px;
+  }
+
+  .search { position: relative; min-width: 0; }
+  .search__icon {
+    position: absolute;
+    top: 50%;
+    left: 17px;
+    width: 19px;
+    height: 19px;
+    transform: translateY(-50%);
+    color: var(--muted);
+    pointer-events: none;
+  }
+  .search input {
+    width: 100%;
+    height: 50px;
+    padding: 0 78px 0 48px;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    font-size: 1rem;
+    line-height: 1.2;
+    appearance: none;
+    transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
+  }
+  .search input::placeholder { color: #857a6b; opacity: 1; }
+  .search input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+  .search input:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px rgba(178, 58, 11, 0.16);
+  }
+  .search__clear {
+    position: absolute;
+    top: 50%;
+    right: 44px;
+    transform: translateY(-50%);
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--paper-2);
+    color: var(--ink);
+    font-size: 1.05rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .search__clear:hover { background: var(--line); }
+  .search__clear:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .search__kbd {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    min-width: 24px;
+    padding: 2px 7px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    background: var(--paper);
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    text-align: center;
+    pointer-events: none;
+  }
+
+  .status {
+    margin: 0;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .status b { color: var(--ink); font-weight: 700; }
+
+  .filters {
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+  }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-block: 10px 12px;
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    flex: none;
+    padding: 7px 13px;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease);
+  }
+  .chip:hover { border-color: var(--accent); color: var(--accent-deep); }
+  .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .chip[aria-pressed="true"]:hover { background: #000; color: #fff; }
+  .chip b {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    opacity: 0.62;
+  }
+  .chip:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+  /* ---------- Catalog ---------- */
+  main { padding-block: clamp(26px, 5vw, 48px) clamp(40px, 7vw, 72px); }
+
+  .cat { margin-bottom: clamp(34px, 5vw, 54px); }
+  .cat__head {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: baseline;
+    column-gap: 14px;
+    row-gap: 4px;
+    padding-bottom: 10px;
+    margin-bottom: clamp(14px, 2vw, 20px);
+    border-bottom: 2px solid var(--ink);
+  }
+  .cat__index {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+  }
+  .cat__head h2 {
+    margin: 0;
+    font-size: clamp(1.35rem, 2.6vw, 1.8rem);
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+  }
+  .cat__count {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .cat__note {
+    grid-column: 1 / -1;
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(232px, 1fr));
+    gap: clamp(12px, 1.7vw, 20px);
+  }
+
+  .card {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    background: var(--surface);
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    overflow: hidden;
+    box-shadow: 0 1px 0 rgba(25, 21, 16, 0.03);
+    transition: transform 0.24s var(--ease), box-shadow 0.24s var(--ease), border-color 0.24s var(--ease);
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    border-color: var(--line-strong);
+    box-shadow: var(--shadow);
+  }
+  .card:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+  .card__media {
+    display: block;
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: var(--media);
+    border-bottom: 1px solid var(--line);
+  }
+  .card__media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s var(--ease);
+  }
+  .card:hover .card__media img { transform: scale(1.035); }
+
+  .card__body {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 13px 15px 15px;
+    min-width: 0;
+  }
+  .card__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 22px;
+  }
+  .code {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: var(--accent-soft);
+    color: var(--accent-deep);
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+  }
+  .card__cat {
+    font-size: 0.8125rem;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .card__name {
+    display: block;
+    font-size: 1.04rem;
+    font-weight: 700;
+    line-height: 1.28;
+    letter-spacing: -0.012em;
+    text-wrap: pretty;
+  }
+  .card__foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 2px 7px;
+    margin-top: auto;
+    padding-top: 9px;
+    border-top: 1px dashed var(--line);
+  }
+  .price {
+    font-size: 1.42rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+  }
+  .card__unit { font-size: 0.8125rem; color: var(--muted); }
+  .card__more {
+    margin-left: auto;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: var(--accent-deep);
+  }
+  mark {
+    background: #ffe2ab;
+    color: #5a2c00;
+    border-radius: 3px;
+    padding: 0 1px;
+  }
+
+  /* ---------- Empty state ---------- */
+  .empty {
+    display: grid;
+    justify-items: center;
+    gap: 6px;
+    padding: clamp(30px, 6vw, 56px) 24px;
+    border: 1px dashed var(--line-strong);
+    border-radius: var(--r-lg);
+    background: var(--surface);
+    text-align: center;
+  }
+  .empty__icon {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 6px;
+    border-radius: 50%;
+    background: var(--paper-2);
+    color: var(--muted);
+  }
+  .empty__icon svg { width: 26px; height: 26px; }
+  .empty__title { margin: 0; font-size: clamp(1.15rem, 2.4vw, 1.4rem); font-weight: 800; letter-spacing: -0.02em; }
+  .empty__text { margin: 0 0 12px; max-width: 46ch; color: var(--muted); font-size: 0.95rem; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 46px;
+    padding: 0 19px;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease);
+  }
+  .btn:hover { border-color: var(--ink); background: var(--paper); }
+  .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .btn--accent { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn--accent:hover { background: var(--accent-deep); border-color: var(--accent-deep); color: #fff; }
+
+  /* ---------- How to buy ---------- */
+  .buy {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+    gap: clamp(14px, 2.4vw, 24px);
+    margin-top: clamp(10px, 2vw, 20px);
+    padding-top: clamp(30px, 5vw, 48px);
+    border-top: 1px solid var(--line-strong);
+  }
+  .panel {
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    background: var(--surface);
+    padding: clamp(20px, 3vw, 30px);
+  }
+  .panel h2 {
+    margin: 0 0 4px;
+    font-size: clamp(1.25rem, 2.4vw, 1.55rem);
+    font-weight: 800;
+    letter-spacing: -0.025em;
+  }
+  .panel > p { margin: 0 0 18px; color: var(--muted); font-size: 0.95rem; }
+
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+  .steps li {
+    display: grid;
+    grid-template-columns: 38px minmax(0, 1fr);
+    gap: 13px;
+    align-items: start;
+  }
+  .steps__n {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid var(--line-strong);
+    background: var(--paper);
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--accent-deep);
+  }
+  .steps strong { display: block; font-weight: 700; line-height: 1.3; }
+  .steps span:not(.steps__n) { color: var(--muted); font-size: 0.92rem; }
+
+  .store { display: grid; align-content: start; gap: 14px; }
+  .store__open {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--ok);
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+  .store__open::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--ok);
+    box-shadow: 0 0 0 3px rgba(47, 107, 70, 0.16);
+  }
+  .store dl { margin: 0; display: grid; gap: 10px; }
+  .store dt { font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+  .store dd { margin: 1px 0 0; font-size: 0.95rem; }
+  .store__phone { font-size: 1.08rem; font-weight: 700; }
+
+  .note {
+    margin: 18px 0 0;
+    padding: 10px 0 0;
+    border-top: 1px dashed var(--line);
+    font-size: 0.8125rem;
+    color: var(--muted);
+  }
+
+  /* ---------- Footer ---------- */
+  .site-foot {
+    background: var(--ink);
+    color: #efe7da;
+    padding-block: clamp(32px, 5vw, 52px) 26px;
+  }
+  .site-foot a { color: #f0b9a2; }
+  .site-foot a:hover { color: #ffd8c7; }
+  .site-foot a:focus-visible { outline: 3px solid #f0b9a2; outline-offset: 3px; border-radius: 3px; }
+  .foot__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: clamp(24px, 4vw, 48px);
+    align-items: start;
+  }
+  .foot__brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 12px;
+    font-weight: 800;
+    font-size: 1.05rem;
+    letter-spacing: -0.01em;
+  }
+  .foot__brand .brand__mark { background: #efe7da; color: var(--ink); box-shadow: none; }
+  .foot__brand .brand__mark::after { box-shadow: 0 0 0 3px var(--ink); }
+  .foot__blurb { margin: 0; max-width: 42ch; font-size: 0.92rem; color: #cfc4b2; }
+  .foot__title { color: #f0b9a2; margin-bottom: 10px; }
+  .foot__list { margin-top: 0; }
+  .credits { margin-top: 20px; }
+  .credits summary {
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #efe7da;
+    padding: 8px 0;
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .credits summary::-webkit-details-marker { display: none; }
+  .credits summary::before {
+    content: "+";
+    display: grid;
+    place-items: center;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #6f6455;
+    border-radius: 50%;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: #f0b9a2;
+  }
+  .credits[open] summary::before { content: "−"; }
+  .credits summary:focus-visible { outline: 3px solid #f0b9a2; outline-offset: 3px; border-radius: 4px; }
+  .credits ul, ul.credits {
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 7px;
+    font-size: 0.8125rem;
+    color: #cfc4b2;
+    line-height: 1.45;
+  }
+  .credits li { padding-left: 13px; border-left: 2px solid #3d362c; }
+  .foot__legal {
+    margin-top: clamp(26px, 4vw, 40px);
+    padding-top: 18px;
+    border-top: 1px solid #3d362c;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+    justify-content: space-between;
+    font-size: 0.8125rem;
+    color: #b7ab99;
+  }
+  .foot__legal p { margin: 0; max-width: 62ch; }
+
+  /* ---------- Product dialog ---------- */
+  .sheet {
+    width: min(920px, calc(100vw - 32px));
+    max-height: min(92vh, 780px);
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: 0 40px 90px -24px rgba(0, 0, 0, 0.55);
+    overflow: auto;
+  }
+  .sheet[open] { animation: sheet-in 0.28s var(--ease); }
+  .sheet::backdrop { background: rgba(25, 21, 16, 0.56); }
+  @keyframes sheet-in {
+    from { opacity: 0; transform: translateY(14px) scale(0.985); }
+    to { opacity: 1; transform: none; }
+  }
+  .sheet__grid { display: grid; grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr); }
+  .sheet__media {
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: var(--media);
+    border-right: 1px solid var(--line);
+    min-height: 0;
+  }
+  .sheet__media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: 560px;
+    object-fit: contain;
+  }
+  .sheet__body {
+    display: grid;
+    align-content: start;
+    gap: 11px;
+    padding: clamp(22px, 3.4vw, 34px);
+  }
+  .sheet__top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding-right: 34px; }
+  .sheet__cat {
+    font-size: 0.8125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--muted);
+  }
+  .sheet h2 {
+    margin: 0;
+    font-size: clamp(1.4rem, 3vw, 1.95rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+  .sheet__price { margin: 2px 0 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+  .sheet__price span:first-child { font-size: clamp(1.7rem, 4vw, 2.15rem); font-weight: 900; letter-spacing: -0.035em; }
+  .sheet__cur { font-size: 0.8125rem; color: var(--muted); }
+  .sheet__unit { margin: 0; font-size: 0.8125rem; color: var(--muted); }
+  .sheet__desc { margin: 4px 0 2px; color: #403a31; font-size: 0.96rem; }
+
+  .specs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 18px;
+    margin: 2px 0 4px;
+    padding: 0;
+    border-top: 1px solid var(--line);
+  }
+  .specs > div { padding: 8px 0; border-bottom: 1px solid var(--line); min-width: 0; }
+  .specs dt { font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .specs dd { margin: 1px 0 0; font-size: 0.92rem; font-weight: 600; }
+
+  .sheet__actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 6px; }
+  .sheet__fine { margin: 0; font-size: 0.8125rem; color: var(--muted); }
+  .sheet__x {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 1.3rem;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 4px 14px -6px rgba(0, 0, 0, 0.35);
+  }
+  .sheet__x:hover { background: var(--paper-2); }
+  .sheet__x:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 860px) {
+    .buy { grid-template-columns: 1fr; }
+    .sheet { max-height: 94vh; }
+    .sheet__grid { grid-template-columns: 1fr; }
+    .sheet__media { border-right: 0; border-bottom: 1px solid var(--line); }
+    .sheet__media img { max-height: 250px; }
+    .foot__grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 620px) {
+    .toolbar__inner { grid-template-columns: minmax(0, 1fr); gap: 4px; padding-bottom: 2px; }
+    .status { padding-bottom: 6px; }
+    .search__kbd { display: none; }
+    .search input { padding-right: 44px; }
+    .search__clear { right: 12px; }
+    .masthead h1 { max-width: 100%; }
+    .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+    .stats > div { border-right: 0; margin-right: 0; padding-right: 0; }
+    .grid { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+  }
+  @media (max-width: 420px) {
+    .brand__text span { font-size: 0.75rem; }
+    .grid { grid-template-columns: 1fr; }
+    .card__media { aspect-ratio: 16 / 10; }
+    .specs { grid-template-columns: 1fr; }
+    .sheet__body { padding: 20px 18px 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+    .card:hover, .card:hover .card__media img { transform: none; }
+  }
+
+</style>
+</head>
+<body>
+<a class="skip" href="#catalogo">Saltar al catálogo</a>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand__mark" aria-hidden="true">FN</span>
+      <span class="brand__text">
+        <strong>Ferretería Norte</strong>
+        <span>Sucursal Naco · Catálogo 2026</span>
+      </span>
+    </div>
+
+    <p class="eyebrow">Precios en pesos dominicanos · ITBIS incluido</p>
+    <h1>Todo para el oficio, <em>con precio a la vista.</em></h1>
+    <p class="lede">Quince artículos de mostrador, del martillo al foco LED. Busca por nombre o código, filtra por departamento y abre la ficha para ver especificaciones y presentación.</p>
+
+    <dl class="stats">
+      <div><dt>Artículos</dt><dd>15</dd></div>
+      <div><dt>Departamentos</dt><dd>6</dd></div>
+      <div><dt>Sucursal</dt><dd>1</dd></div>
+      <div><dt>Impuestos</dt><dd>Incluidos</dd></div>
+    </dl>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap">
+    <div class="toolbar__inner">
+      <form class="search" id="search-form" role="search">
+        <label class="sr-only" for="q">Buscar producto por nombre o código</label>
+        <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.4-3.4"></path>
+        </svg>
+        <input id="q" name="q" type="search" placeholder="Busca martillo, FER-1001, plomería…" autocomplete="off" spellcheck="false" aria-describedby="status">
+        <button class="search__clear" id="clear" type="button" aria-label="Limpiar búsqueda" hidden>×</button>
+        <kbd class="search__kbd" aria-hidden="true">/</kbd>
+      </form>
+      <p class="status" id="status" role="status" aria-live="polite">15 artículos</p>
+    </div>
+  </div>
+</div>
+
+<div class="filters">
+  <div class="wrap">
+    <div class="chips" role="group" aria-label="Filtrar por categoría">
+      <button class="chip" type="button" data-cat="" aria-pressed="true">Todo <b>15</b></button>
+      <button class="chip" type="button" data-cat="herramientas" aria-pressed="false">Herramientas <b>6</b></button>
+      <button class="chip" type="button" data-cat="pintura" aria-pressed="false">Pintura <b>2</b></button>
+      <button class="chip" type="button" data-cat="plomeria" aria-pressed="false">Plomería <b>2</b></button>
+      <button class="chip" type="button" data-cat="electrico" aria-pressed="false">Eléctrico <b>2</b></button>
+      <button class="chip" type="button" data-cat="cerrajeria" aria-pressed="false">Cerrajería <b>1</b></button>
+      <button class="chip" type="button" data-cat="seguridad" aria-pressed="false">Seguridad <b>2</b></button>
+    </div>
+  </div>
+</div>
+
+<main id="catalogo" tabindex="-1">
+  <div class="wrap">
+
+    <section class="cat" data-cat="herramientas" data-label="Herramientas" data-total="6" aria-labelledby="cat-herramientas">
+      <header class="cat__head">
+        <span class="cat__index" aria-hidden="true">01</span>
+        <h2 id="cat-herramientas">Herramientas</h2>
+        <span class="cat__count" data-count>6</span>
+        <p class="cat__note">De golpe, de precisión y de corte. Las básicas que no deberían faltar en la caja.</p>
+      </header>
+      <ul class="grid">
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-1001" data-cat="herramientas" data-name="Martillo de uña 16 oz"
+            data-price="$289" data-unit="pieza" data-unit-long="Precio por pieza"
+            data-keywords="martillo carpintero clavar extraer uña"
+            data-img="img/martillo.jpg" data-img-w="720" data-img-h="540"
+            data-img-alt="Martillo de uña con cabeza de acero y mango bicolor"
+            data-desc="Cabeza de acero forjado y mango de fibra de vidrio con grip antideslizante. Equilibrado para clavar y extraer clavos sin fatiga."
+            data-specs='[["Peso","16 oz (454 g)"],["Mango","Fibra de vidrio"],["Cabeza","Acero al carbono"],["Largo","33 cm"]]'
+            aria-label="Ver ficha de Martillo de uña 16 oz, código FER-1001, precio $289">
+            <span class="card__media"><img src="img/martillo.jpg" width="720" height="540" loading="lazy" decoding="async" alt="Martillo de uña con cabeza de acero y mango bicolor"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-1001</span><span class="card__cat">Herramientas</span></span>
+              <span class="card__name">Martillo de uña 16 oz</span>
+              <span class="card__foot"><span class="price">$289</span><span class="card__unit">pieza</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-1002" data-cat="herramientas" data-name="Destornillador Phillips n.º 2"
+            data-price="$129" data-unit="pieza" data-unit-long="Precio por pieza"
+            data-keywords="desarmador destornillador phillips punta imantada"
+            data-img="img/destornillador.jpg" data-img-w="720" data-img-h="347"
+            data-img-alt="Destornillador Phillips con mango negro"
+            data-desc="Punta Phillips n.º 2 imantada y mango ergonómico de tres componentes. Para muebles, electrodomésticos y tablaroca."
+            data-specs='[["Punta","Phillips n.º 2"],["Largo","22 cm"],["Mango","TPR + polipropileno"],["Imán","Sí"]]'
+            aria-label="Ver ficha de Destornillador Phillips n.º 2, código FER-1002, precio $129">
+            <span class="card__media"><img src="img/destornillador.jpg" width="720" height="347" loading="lazy" decoding="async" alt="Destornillador Phillips con mango negro"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-1002</span><span class="card__cat">Herramientas</span></span>
+              <span class="card__name">Destornillador Phillips n.º 2</span>
+              <span class="card__foot"><span class="price">$129</span><span class="card__unit">pieza</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-1003" data-cat="herramientas" data-name="Llave ajustable 10&quot;"
+            data-price="$249" data-unit="pieza" data-unit-long="Precio por pieza"
+            data-keywords="llave inglesa ajustable perica tuercas"
+            data-img="img/llave.jpg" data-img-w="720" data-img-h="465"
+            data-img-alt="Llave ajustable de acero cromado"
+            data-desc="Mandíbula móvil con escala milimétrica y acabado cromado anticorrosión. Aprieta tuercas de hasta 30 mm."
+            data-specs='[["Apertura máx.","30 mm"],["Largo","25 cm (10 pulgadas)"],["Material","Cromo vanadio"],["Acabado","Cromado"]]'
+            aria-label="Ver ficha de Llave ajustable de 10 pulgadas, código FER-1003, precio $249">
+            <span class="card__media"><img src="img/llave.jpg" width="720" height="465" loading="lazy" decoding="async" alt="Llave ajustable de acero cromado"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-1003</span><span class="card__cat">Herramientas</span></span>
+              <span class="card__name">Llave ajustable 10"</span>
+              <span class="card__foot"><span class="price">$249</span><span class="card__unit">pieza</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-1004" data-cat="herramientas" data-name="Cinta métrica 5 m"
+            data-price="$159" data-unit="pieza" data-unit-long="Precio por pieza"
+            data-keywords="cinta medir metro flexometro"
+            data-img="img/cinta.jpg" data-img-w="720" data-img-h="480"
+            data-img-alt="Cinta métrica amarilla con carcasa negra"
+            data-desc="Cinta de acero recubierta de nylon, freno automático y clip para cinturón. Lectura en centímetros y pulgadas."
+            data-specs='[["Longitud","5 m"],["Ancho de cinta","25 mm"],["Carcasa","ABS con recubrimiento"],["Unidades","Centímetros y pulgadas"]]'
+            aria-label="Ver ficha de Cinta métrica de 5 metros, código FER-1004, precio $159">
+            <span class="card__media"><img src="img/cinta.jpg" width="720" height="480" loading="lazy" decoding="async" alt="Cinta métrica amarilla con carcasa negra"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-1004</span><span class="card__cat">Herramientas</span></span>
+              <span class="card__name">Cinta métrica 5 m</span>
+              <span class="card__foot"><span class="price">$159</span><span class="card__unit">pieza</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-1005" data-cat="herramientas" data-name="Taladro inalámbrico 14,4 V"
+            data-price="$2,499" data-unit="equipo" data-unit-long="Precio por equipo con maletín"
+            data-keywords="taladro atornillador inalambrico bateria litio perforar"
+            data-img="img/taladro.jpg" data-img-w="720" data-img-h="540"
+            data-img-alt="Taladro inalámbrico con batería y maletín"
+            data-desc="Dos baterías de litio, portabrocas de 10 mm y 18 posiciones de torque. Incluye cargador y maletín."
+            data-specs='[["Voltaje","14,4 V"],["Baterías","2 × 1,5 Ah Li-ion"],["Portabrocas","10 mm"],["Torque","18 posiciones"]]'
+            aria-label="Ver ficha de Taladro inalámbrico de 14,4 voltios, código FER-1005, precio $2,499">
+            <span class="card__media"><img src="img/taladro.jpg" width="720" height="540" loading="lazy" decoding="async" alt="Taladro inalámbrico con batería y maletín"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-1005</span><span class="card__cat">Herramientas</span></span>
+              <span class="card__name">Taladro inalámbrico 14,4 V</span>
+              <span class="card__foot"><span class="price">$2,499</span><span class="card__unit">equipo</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-1006" data-cat="herramientas" data-name="Alicates de presión 10&quot;"
+            data-price="$319" data-unit="pieza" data-unit-long="Precio por pieza"
+            data-keywords="pinza alicates presion perro mordaza"
+            data-img="img/alicates.jpg" data-img-w="720" data-img-h="529"
+            data-img-alt="Alicates de presión de acero con mordaza curva"
+            data-desc="Mordaza curva con liberación rápida y tornillo de ajuste. Sujeción firme para soldadura y plomería."
+            data-specs='[["Largo","25 cm (10 pulgadas)"],["Tipo","Mordaza curva"],["Ajuste","Tornillo"],["Material","Cromo vanadio"]]'
+            aria-label="Ver ficha de Alicates de presión de 10 pulgadas, código FER-1006, precio $319">
+            <span class="card__media"><img src="img/alicates.jpg" width="720" height="529" loading="lazy" decoding="async" alt="Alicates de presión de acero con mordaza curva"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-1006</span><span class="card__cat">Herramientas</span></span>
+              <span class="card__name">Alicates de presión 10"</span>
+              <span class="card__foot"><span class="price">$319</span><span class="card__unit">pieza</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+      </ul>
+    </section>
+
+    <section class="cat" data-cat="pintura" data-label="Pintura" data-total="2" aria-labelledby="cat-pintura">
+      <header class="cat__head">
+        <span class="cat__index" aria-hidden="true">02</span>
+        <h2 id="cat-pintura">Pintura</h2>
+        <span class="cat__count" data-count>2</span>
+        <p class="cat__note">Para renovar una pared o dejar listo el mueble del taller.</p>
+      </header>
+      <ul class="grid">
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-2001" data-cat="pintura" data-name="Rodillo 9&quot;"
+            data-price="$189" data-unit="pieza" data-unit-long="Precio por pieza"
+            data-keywords="rodillo pintura brocha felpa pared"
+            data-img="img/rodillo.jpg" data-img-w="720" data-img-h="307"
+            data-img-alt="Rodillo de pintura con mango de plástico"
+            data-desc="Felpa sintética de 9 pulgadas para pintura base agua o aceite. Jaula metálica y mango de plástico resistente."
+            data-specs='[["Ancho","23 cm (9 pulgadas)"],["Felpa","12 mm"],["Uso","Base agua y aceite"],["Mango","Plástico"]]'
+            aria-label="Ver ficha de Rodillo de 9 pulgadas, código FER-2001, precio $189">
+            <span class="card__media"><img src="img/rodillo.jpg" width="720" height="307" loading="lazy" decoding="async" alt="Rodillo de pintura con mango de plástico"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-2001</span><span class="card__cat">Pintura</span></span>
+              <span class="card__name">Rodillo 9"</span>
+              <span class="card__foot"><span class="price">$189</span><span class="card__unit">pieza</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-2002" data-cat="pintura" data-name="Lija n.º 120"
+            data-price="$45" data-unit="paquete" data-unit-long="Precio por paquete de 5 hojas"
+            data-keywords="lija papel madera metal grano"
+            data-img="img/lija.jpg" data-img-w="720" data-img-h="479"
+            data-img-alt="Hojas de lija de distintos granos"
+            data-desc="Óxido de aluminio para acabado fino en madera y metal. Paquete de cinco hojas de 23 × 28 cm."
+            data-specs='[["Grano","120"],["Hojas","5"],["Tamaño","23 × 28 cm"],["Soporte","Papel"]]'
+            aria-label="Ver ficha de Lija número 120, código FER-2002, precio $45 el paquete">
+            <span class="card__media"><img src="img/lija.jpg" width="720" height="479" loading="lazy" decoding="async" alt="Hojas de lija de distintos granos"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-2002</span><span class="card__cat">Pintura</span></span>
+              <span class="card__name">Lija n.º 120</span>
+              <span class="card__foot"><span class="price">$45</span><span class="card__unit">paquete</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+      </ul>
+    </section>
+
+    <section class="cat" data-cat="plomeria" data-label="Plomería" data-total="2" aria-labelledby="cat-plomeria">
+      <header class="cat__head">
+        <span class="cat__index" aria-hidden="true">03</span>
+        <h2 id="cat-plomeria">Plomería</h2>
+        <span class="cat__count" data-count>2</span>
+        <p class="cat__note">Dos imprescindibles para sellar y reparar sin llamar al plomero.</p>
+      </header>
+      <ul class="grid">
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-3001" data-cat="plomeria" data-name="Cinta de teflón 12 mm"
+            data-price="$25" data-unit="rollo" data-unit-long="Precio por rollo de 10 m"
+            data-keywords="teflon cinta plomeria rosca agua gas"
+            data-img="img/teflon.jpg" data-img-w="720" data-img-h="444"
+            data-img-alt="Rollos de cinta de teflón"
+            data-desc="Sellado de roscas en tuberías de agua y gas. Rollo de 12 mm de ancho por 10 m de largo."
+            data-specs='[["Ancho","12 mm"],["Largo","10 m"],["Material","PTFE"],["Uso","Agua y gas"]]'
+            aria-label="Ver ficha de Cinta de teflón de 12 milímetros, código FER-3001, precio $25 el rollo">
+            <span class="card__media"><img src="img/teflon.jpg" width="720" height="444" loading="lazy" decoding="async" alt="Rollos de cinta de teflón"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-3001</span><span class="card__cat">Plomería</span></span>
+              <span class="card__name">Cinta de teflón 12 mm</span>
+              <span class="card__foot"><span class="price">$25</span><span class="card__unit">rollo</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-3002" data-cat="plomeria" data-name="Silicón sanitario"
+            data-price="$99" data-unit="cartucho" data-unit-long="Precio por cartucho de 280 ml"
+            data-keywords="silicon sellador baño cocina hongos transparente"
+            data-img="img/silicon.jpg" data-img-w="720" data-img-h="540"
+            data-img-alt="Cartucho de silicón sellador"
+            data-desc="Sellador de silicona neutra con protección antihongos para baños y cocinas. Acabado transparente."
+            data-specs='[["Contenido","280 ml"],["Color","Transparente"],["Curado","24 h"],["Uso","Zonas húmedas"]]'
+            aria-label="Ver ficha de Silicón sanitario, código FER-3002, precio $99 el cartucho">
+            <span class="card__media"><img src="img/silicon.jpg" width="720" height="540" loading="lazy" decoding="async" alt="Cartucho de silicón sellador"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-3002</span><span class="card__cat">Plomería</span></span>
+              <span class="card__name">Silicón sanitario</span>
+              <span class="card__foot"><span class="price">$99</span><span class="card__unit">cartucho</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+      </ul>
+    </section>
+
+    <section class="cat" data-cat="electrico" data-label="Eléctrico" data-total="2" aria-labelledby="cat-electrico">
+      <header class="cat__head">
+        <span class="cat__index" aria-hidden="true">04</span>
+        <h2 id="cat-electrico">Eléctrico</h2>
+        <span class="cat__count" data-count>2</span>
+        <p class="cat__note">Iluminación y conexión para el cuarto, el patio o el taller.</p>
+      </header>
+      <ul class="grid">
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-4001" data-cat="electrico" data-name="Foco LED 9 W E27"
+            data-price="$79" data-unit="pieza" data-unit-long="Precio por pieza"
+            data-keywords="foco bombilla led luz e27 ahorrador"
+            data-img="img/foco.jpg" data-img-w="720" data-img-h="720"
+            data-img-alt="Foco LED de rosca estándar E27"
+            data-desc="Luz cálida de 806 lúmenes, rosca E27 estándar y vida útil de 15,000 horas."
+            data-specs='[["Potencia","9 W"],["Flujo","806 lm"],["Rosca","E27"],["Temp. de color","3000 K"]]'
+            aria-label="Ver ficha de Foco LED de 9 vatios, código FER-4001, precio $79">
+            <span class="card__media"><img src="img/foco.jpg" width="720" height="720" loading="lazy" decoding="async" alt="Foco LED de rosca estándar E27"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-4001</span><span class="card__cat">Eléctrico</span></span>
+              <span class="card__name">Foco LED 9 W E27</span>
+              <span class="card__foot"><span class="price">$79</span><span class="card__unit">pieza</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-4002" data-cat="electrico" data-name="Extensión 5 m"
+            data-price="$229" data-unit="pieza" data-unit-long="Precio por pieza"
+            data-keywords="extension cable alargador corriente contacto"
+            data-img="img/extension.jpg" data-img-w="720" data-img-h="446"
+            data-img-alt="Extensión eléctrica con clavija y contacto"
+            data-desc="Cable calibre 16 con clavija polarizada y contacto con tapa. Para uso doméstico y de taller."
+            data-specs='[["Largo","5 m"],["Calibre","16 AWG"],["Contactos","2 + tierra"],["Uso","Interior"]]'
+            aria-label="Ver ficha de Extensión eléctrica de 5 metros, código FER-4002, precio $229">
+            <span class="card__media"><img src="img/extension.jpg" width="720" height="446" loading="lazy" decoding="async" alt="Extensión eléctrica con clavija y contacto"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-4002</span><span class="card__cat">Eléctrico</span></span>
+              <span class="card__name">Extensión 5 m</span>
+              <span class="card__foot"><span class="price">$229</span><span class="card__unit">pieza</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+      </ul>
+    </section>
+
+    <section class="cat" data-cat="cerrajeria" data-label="Cerrajería" data-total="1" aria-labelledby="cat-cerrajeria">
+      <header class="cat__head">
+        <span class="cat__index" aria-hidden="true">05</span>
+        <h2 id="cat-cerrajeria">Cerrajería</h2>
+        <span class="cat__count" data-count>1</span>
+        <p class="cat__note">Seguridad mecánica para puertas, portones y bicicletas.</p>
+      </header>
+      <ul class="grid">
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-5001" data-cat="cerrajeria" data-name="Candado de latón 50 mm"
+            data-price="$199" data-unit="pieza" data-unit-long="Precio por pieza"
+            data-keywords="candado cerradura llave laton puerta"
+            data-img="img/candado.jpg" data-img-w="720" data-img-h="720"
+            data-img-alt="Candado de latón con llave"
+            data-desc="Cuerpo de latón macizo y arco de acero templado. Incluye dos llaves."
+            data-specs='[["Ancho","50 mm"],["Material","Latón"],["Arco","Acero templado"],["Llaves","2"]]'
+            aria-label="Ver ficha de Candado de latón de 50 milímetros, código FER-5001, precio $199">
+            <span class="card__media"><img src="img/candado.jpg" width="720" height="720" loading="lazy" decoding="async" alt="Candado de latón con llave"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-5001</span><span class="card__cat">Cerrajería</span></span>
+              <span class="card__name">Candado de latón 50 mm</span>
+              <span class="card__foot"><span class="price">$199</span><span class="card__unit">pieza</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+      </ul>
+    </section>
+
+    <section class="cat" data-cat="seguridad" data-label="Seguridad" data-total="2" aria-labelledby="cat-seguridad">
+      <header class="cat__head">
+        <span class="cat__index" aria-hidden="true">06</span>
+        <h2 id="cat-seguridad">Seguridad</h2>
+        <span class="cat__count" data-count>2</span>
+        <p class="cat__note">Protección personal para trabajar con las manos y los ojos.</p>
+      </header>
+      <ul class="grid">
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-6001" data-cat="seguridad" data-name="Guantes de trabajo"
+            data-price="$149" data-unit="par" data-unit-long="Precio por par"
+            data-keywords="guantes trabajo piel proteccion manos"
+            data-img="img/guantes.jpg" data-img-w="720" data-img-h="540"
+            data-img-alt="Guantes de trabajo de piel"
+            data-desc="Guantes de piel con refuerzo en palma y puño elástico. Tallas M y L para uso general."
+            data-specs='[["Material","Piel vacuno"],["Tallas","M y L"],["Refuerzo","Palma"],["Uso","General"]]'
+            aria-label="Ver ficha de Guantes de trabajo, código FER-6001, precio $149 el par">
+            <span class="card__media"><img src="img/guantes.jpg" width="720" height="540" loading="lazy" decoding="async" alt="Guantes de trabajo de piel"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-6001</span><span class="card__cat">Seguridad</span></span>
+              <span class="card__name">Guantes de trabajo</span>
+              <span class="card__foot"><span class="price">$149</span><span class="card__unit">par</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+        <li>
+          <button class="card" type="button" data-open
+            data-code="FER-6002" data-cat="seguridad" data-name="Gafas de seguridad"
+            data-price="$139" data-unit="pieza" data-unit-long="Precio por pieza"
+            data-keywords="gafas lentes seguridad proteccion ojos taller"
+            data-img="img/gafas.jpg" data-img-w="720" data-img-h="405"
+            data-img-alt="Gafas de seguridad con lente transparente"
+            data-desc="Lente transparente con protección lateral y tratamiento antiempañante. Cumple la norma ANSI Z87.1."
+            data-specs='[["Lente","Policarbonato"],["Norma","ANSI Z87.1"],["Antiempañante","Sí"],["Uso","Taller"]]'
+            aria-label="Ver ficha de Gafas de seguridad, código FER-6002, precio $139">
+            <span class="card__media"><img src="img/gafas.jpg" width="720" height="405" loading="lazy" decoding="async" alt="Gafas de seguridad con lente transparente"></span>
+            <span class="card__body">
+              <span class="card__top"><span class="code">FER-6002</span><span class="card__cat">Seguridad</span></span>
+              <span class="card__name">Gafas de seguridad</span>
+              <span class="card__foot"><span class="price">$139</span><span class="card__unit">pieza</span><span class="card__more" aria-hidden="true">Ver ficha →</span></span>
+            </span>
+          </button>
+        </li>
+
+      </ul>
+    </section>
+
+    <div class="empty" id="empty" hidden>
+      <span class="empty__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.4-3.4"></path>
+          <path d="M8.5 11h5"></path>
+        </svg>
+      </span>
+      <p class="empty__title" id="empty-title">Sin resultados para «<span id="empty-q"></span>»</p>
+      <p class="empty__text">Revisa la ortografía, prueba con una palabra más general o busca por código, por ejemplo <strong>FER-1001</strong>.</p>
+      <button class="btn" type="button" id="reset-empty">Ver todo el catálogo</button>
+    </div>
+
+  </div>
+</main>
+
+<div class="wrap">
+  <section class="buy" aria-labelledby="buy-title">
+    <div class="panel">
+      <h2 id="buy-title">Cómo comprar</h2>
+      <p>Sin carrito ni registro: el catálogo es para consultar y apartar en mostrador.</p>
+      <ol class="steps">
+        <li>
+          <span class="steps__n" aria-hidden="true">01</span>
+          <span><strong>Encuentra tu artículo</strong><span>Busca por nombre, código o filtra por departamento.</span></span>
+        </li>
+        <li>
+          <span class="steps__n" aria-hidden="true">02</span>
+          <span><strong>Apártalo por teléfono</strong><span>Llama al mostrador y te lo reservamos 24 horas sin costo.</span></span>
+        </li>
+        <li>
+          <span class="steps__n" aria-hidden="true">03</span>
+          <span><strong>Recoge y paga</strong><span>En sucursal, con efectivo, tarjeta o transferencia.</span></span>
+        </li>
+      </ol>
+      <p class="note">Los precios ya incluyen ITBIS. No manejamos ventas ni pagos en línea en esta demostración.</p>
+    </div>
+
+    <div class="panel store">
+      <span class="store__open">Horario de mostrador</span>
+      <h2>Ferretería Norte</h2>
+      <dl>
+        <div>
+          <dt>Dirección</dt>
+          <dd>Av. 27 de Febrero 245, Ensanche Naco<br>Santo Domingo, Distrito Nacional</dd>
+        </div>
+        <div>
+          <dt>Horario</dt>
+          <dd>Lunes a sábado, 8:00 a 19:00<br>Domingo, 9:00 a 14:00</dd>
+        </div>
+        <div>
+          <dt>Teléfono</dt>
+          <dd><a class="store__phone" href="tel:+18095550123">809 555 0123</a></dd>
+        </div>
+      </dl>
+      <p class="note">Apartado sin costo durante 24 horas. Presenta el código del producto al llamar.</p>
+    </div>
+  </section>
+</div>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <p class="foot__brand"><span class="brand__mark" aria-hidden="true">FN</span> Ferretería Norte</p>
+        <p class="foot__blurb">Catálogo de mostrador con códigos, precios y especificaciones. Hecho para encontrar rápido y comprar sin sorpresas.</p>
+
+        <details class="credits">
+          <summary>Créditos de las fotografías</summary>
+          <ul>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Claw_hammer-1.jpg" target="_blank" rel="noopener">Claw hammer-1.jpg</a> — Shakespeare at en.wikipedia · CC BY-SA 3.0</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Black_screwdriver.png" target="_blank" rel="noopener">Black screwdriver.png</a> — 多多123 · CC BY 4.0</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:2023_Klucz_nastawny.jpg" target="_blank" rel="noopener">2023 Klucz nastawny.jpg</a> — Jacek Halicki · CC BY-SA 4.0</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:B%26Q_Tape_Measure.jpg" target="_blank" rel="noopener">B&amp;Q Tape Measure.jpg</a> — 多多123 · CC BY 4.0</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Cordless_drill_Metabo_BS_14,4_Li.JPG" target="_blank" rel="noopener">Cordless drill Metabo BS 14,4 Li.JPG</a> — Загрузкафайла · CC0</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Locking_pliers.jpg" target="_blank" rel="noopener">Locking pliers.jpg</a> — autor no indicado · CC BY-SA 3.0</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Paint-roller_(23956075297).jpg" target="_blank" rel="noopener">Paint-roller (23956075297).jpg</a> — r. nial bradshaw · CC BY 2.0</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Schleifpapier_verschiedene_Sorten.jpg" target="_blank" rel="noopener">Schleifpapier verschiedene Sorten.jpg</a> — Simon Eugster · CC BY-SA 3.0</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:PTFE_Rolls.png" target="_blank" rel="noopener">PTFE Rolls.png</a> — Kees08 · CC BY-SA 4.0</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Led_light_bulb_-_led_lamp_2.png" target="_blank" rel="noopener">Led light bulb - led lamp 2.png</a> — Tommaso.sansone91 · CC0</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Europlug_extension_cord.jpg" target="_blank" rel="noopener">Europlug extension cord.jpg</a> — Peter Lebbing · CC BY-SA 4.0</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Brass_padlock_with_key.jpg" target="_blank" rel="noopener">Brass padlock with key.jpg</a> — Shillings1005 · CC BY-SA 4.0</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Leather_work_gloves_composite_P1010224_copy.jpg" target="_blank" rel="noopener">Leather work gloves composite P1010224 copy.jpg</a> — el cajon yacht club · CC BY 2.0</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:ACE_Didymium_Glasses_RX-1205-BK_Z87%2B.JPG" target="_blank" rel="noopener">ACE Didymium Glasses RX-1205-BK Z87+.JPG</a> — Карма2 · CC BY-SA 4.0</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Silicone_sealant_02.jpg" target="_blank" rel="noopener">Silicone sealant 02.jpg</a> — Vis M · CC BY-SA 4.0</li>
+          </ul>
+        </details>
+      </div>
+
+      <div>
+        <h2 class="eyebrow foot__title">Cómo leer el catálogo</h2>
+        <ul class="credits foot__list">
+          <li><strong>Código FER-####.</strong> Las cuatro cifras identifican el artículo; las dos primeras, el departamento.</li>
+          <li><strong>Precio en DOP.</strong> Todos los importes incluyen ITBIS (18 %). La presentación (pieza, par, rollo o paquete) aparece junto al precio.</li>
+          <li><strong>Fotos de referencia.</strong> Las imágenes son de Wikimedia Commons y pueden no coincidir con el modelo exacto en mostrador.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot__legal">
+      <p>Catálogo demostrativo. La sucursal, el teléfono, los precios y las existencias son ficticios; las fotografías conservan sus licencias originales.</p>
+      <p>© 2026 Ferretería Norte · Hecho en República Dominicana</p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-name" tabindex="-1">
+  <div class="sheet__grid">
+    <div class="sheet__media">
+      <img id="sheet-img" src="img/martillo.jpg" alt="" width="720" height="540">
+    </div>
+    <div class="sheet__body">
+      <div class="sheet__top">
+        <span class="code" id="sheet-code">FER-1001</span>
+        <span class="sheet__cat" id="sheet-cat">Herramientas</span>
+      </div>
+      <h2 id="sheet-name">Martillo de uña 16 oz</h2>
+      <p class="sheet__price"><span id="sheet-price">$289</span><span class="sheet__cur">DOP · ITBIS incluido</span></p>
+      <p class="sheet__unit" id="sheet-unit">Precio por pieza</p>
+      <p class="sheet__desc" id="sheet-desc"></p>
+      <dl class="specs" id="sheet-specs"></dl>
+      <div class="sheet__actions">
+        <a class="btn btn--accent" id="sheet-call" href="tel:+18095550123">Apartar por teléfono</a>
+        <button class="btn" type="button" data-close>Cerrar</button>
+      </div>
+      <p class="sheet__fine">Apartado sin costo durante 24 h. Pago y recolección en sucursal.</p>
+    </div>
+  </div>
+  <button class="sheet__x" type="button" data-close aria-label="Cerrar ficha">×</button>
+</dialog>
+
+<script>
+(() => {
+  "use strict";
+
+  const CATS = {
+    herramientas: "Herramientas",
+    pintura: "Pintura",
+    plomeria: "Plomería",
+    electrico: "Eléctrico",
+    cerrajeria: "Cerrajería",
+    seguridad: "Seguridad"
+  };
+
+  const cards = Array.from(document.querySelectorAll(".card[data-open]"));
+  const sections = Array.from(document.querySelectorAll(".cat"));
+  const input = document.getElementById("q");
+  const form = document.getElementById("search-form");
+  const clearBtn = document.getElementById("clear");
+  const status = document.getElementById("status");
+  const empty = document.getElementById("empty");
+  const emptyQ = document.getElementById("empty-q");
+  const resetEmpty = document.getElementById("reset-empty");
+  const chips = Array.from(document.querySelectorAll(".chip"));
+  const sheet = document.getElementById("sheet");
+  const sheetImg = document.getElementById("sheet-img");
+  const sheetCode = document.getElementById("sheet-code");
+  const sheetCat = document.getElementById("sheet-cat");
+  const sheetName = document.getElementById("sheet-name");
+  const sheetPrice = document.getElementById("sheet-price");
+  const sheetUnit = document.getElementById("sheet-unit");
+  const sheetDesc = document.getElementById("sheet-desc");
+  const sheetSpecs = document.getElementById("sheet-specs");
+
+  let activeCat = "";
+  let lastFocus = null;
+
+  /* Quita acentos y mayúsculas. El mapa permite resaltar sobre el texto original. */
+  const foldMap = (str) => {
+    let folded = "";
+    const map = [];
+    let i = 0;
+    for (const ch of str) {
+      const f = ch.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+      for (const fc of f) {
+        folded += fc;
+        map.push(i);
+      }
+      i += ch.length;
+    }
+    return { folded, map };
+  };
+
+  const normalize = (str) => str.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+
+  const esc = (str) => String(str).replace(/[&<>"']/g, (ch) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  })[ch]);
+
+  const highlight = (text, tokens) => {
+    if (!tokens.length) return esc(text);
+    const { folded, map } = foldMap(text);
+    const ranges = [];
+    for (const token of tokens) {
+      if (token.length < 2) continue;
+      let from = 0;
+      while (from <= folded.length) {
+        const idx = folded.indexOf(token, from);
+        if (idx === -1) break;
+        const next = idx + token.length;
+        const start = map[idx];
+        const end = next < map.length ? map[next] : text.length;
+        if (end > start) ranges.push([start, end]);
+        from = next;
+      }
+    }
+    if (!ranges.length) return esc(text);
+    ranges.sort((a, b) => a[0] - b[0]);
+    const merged = [];
+    for (const range of ranges) {
+      const prev = merged[merged.length - 1];
+      if (prev && range[0] <= prev[1]) prev[1] = Math.max(prev[1], range[1]);
+      else merged.push([range[0], range[1]]);
+    }
+    let html = "";
+    let cursor = 0;
+    for (const [start, end] of merged) {
+      html += esc(text.slice(cursor, start)) + "<mark>" + esc(text.slice(start, end)) + "</mark>";
+      cursor = end;
+    }
+    return html + esc(text.slice(cursor));
+  };
+
+  const items = cards.map((card) => {
+    const d = card.dataset;
+    return {
+      card,
+      cat: d.cat,
+      name: d.name,
+      code: d.code,
+      nameEl: card.querySelector(".card__name"),
+      codeEl: card.querySelector(".code"),
+      hay: normalize([d.name, d.code, CATS[d.cat] || "", d.keywords || "", d.unit || "", d.price || ""].join(" "))
+    };
+  });
+
+  const syncUrl = () => {
+    const params = new URLSearchParams();
+    const q = input.value.trim();
+    if (q) params.set("q", q);
+    if (activeCat) params.set("cat", activeCat);
+    const search = params.toString();
+    const url = location.pathname + (search ? "?" + search : "") + location.hash;
+    try {
+      history.replaceState(null, "", url);
+    } catch (err) {
+      /* file:// puede bloquear replaceState; el catálogo sigue funcionando. */
+    }
+  };
+
+  const apply = () => {
+    const raw = input.value.trim();
+    const tokens = normalize(raw).split(/\s+/).filter(Boolean);
+    const visible = [];
+    const perCat = new Map();
+
+    for (const item of items) {
+      const matches = (activeCat === "" || item.cat === activeCat) &&
+        tokens.every((token) => item.hay.includes(token));
+      item.card.closest("li").hidden = !matches;
+      item.nameEl.innerHTML = highlight(item.name, matches ? tokens : []);
+      item.codeEl.innerHTML = highlight(item.code, matches ? tokens : []);
+      if (matches) {
+        visible.push(item);
+        perCat.set(item.cat, (perCat.get(item.cat) || 0) + 1);
+      }
+    }
+
+    for (const section of sections) {
+      const cat = section.dataset.cat;
+      const count = perCat.get(cat) || 0;
+      const total = Number(section.dataset.total) || 0;
+      section.hidden = count === 0;
+      const countEl = section.querySelector("[data-count]");
+      if (countEl) countEl.textContent = count === total ? String(total) : count + " de " + total;
+    }
+
+    for (const chip of chips) {
+      chip.setAttribute("aria-pressed", String(chip.dataset.cat === activeCat));
+    }
+
+    clearBtn.hidden = raw.length === 0;
+
+    if (visible.length === 0) {
+      status.textContent = "Sin resultados";
+    } else if (raw) {
+      status.innerHTML = "<b>" + visible.length + "</b> " +
+        (visible.length === 1 ? "resultado" : "resultados") + " para «" + esc(raw) + "»";
+    } else if (activeCat) {
+      status.innerHTML = "<b>" + visible.length + "</b> en " + esc(CATS[activeCat]);
+    } else {
+      status.textContent = "15 artículos";
+    }
+
+    empty.hidden = visible.length !== 0;
+    if (visible.length === 0) {
+      emptyQ.textContent = raw || CATS[activeCat] || "tu búsqueda";
+    }
+
+    syncUrl();
+  };
+
+  const openSheet = (card) => {
+    const d = card.dataset;
+    sheetImg.src = d.img;
+    sheetImg.alt = d.imgAlt || d.name;
+    sheetImg.width = d.imgW;
+    sheetImg.height = d.imgH;
+    sheetCode.textContent = d.code;
+    sheetCat.textContent = CATS[d.cat] || "";
+    sheetName.textContent = d.name;
+    sheetPrice.textContent = d.price;
+    sheetUnit.textContent = d.unitLong || ("Precio por " + d.unit);
+    sheetDesc.textContent = d.desc;
+    let specs = [];
+    try {
+      specs = JSON.parse(d.specs || "[]");
+    } catch (err) {
+      specs = [];
+    }
+    sheetSpecs.innerHTML = specs.map(([key, value]) =>
+      "<div><dt>" + esc(key) + "</dt><dd>" + esc(value) + "</dd></div>"
+    ).join("");
+    lastFocus = card;
+    sheet.showModal();
+    /* showModal() enfoca el primer control (el enlace de llamada) y desplaza
+       el diálogo hasta él. Volvemos arriba para que la foto se vea completa. */
+    sheet.scrollTop = 0;
+    sheet.focus({ preventScroll: true });
+  };
+
+  input.addEventListener("input", apply);
+  input.addEventListener("search", apply);
+  form.addEventListener("submit", (event) => event.preventDefault());
+
+  clearBtn.addEventListener("click", () => {
+    input.value = "";
+    apply();
+    input.focus();
+  });
+
+  resetEmpty.addEventListener("click", () => {
+    input.value = "";
+    activeCat = "";
+    apply();
+    input.focus();
+  });
+
+  for (const chip of chips) {
+    chip.addEventListener("click", () => {
+      activeCat = chip.dataset.cat;
+      apply();
+    });
+  }
+
+  document.addEventListener("click", (event) => {
+    const opener = event.target.closest("[data-open]");
+    if (opener) {
+      openSheet(opener);
+      return;
+    }
+    if (event.target.closest("[data-close]")) {
+      sheet.close();
+    }
+  });
+
+  sheet.addEventListener("click", (event) => {
+    if (event.target === sheet) sheet.close();
+  });
+
+  sheet.addEventListener("close", () => {
+    if (lastFocus && lastFocus.offsetParent !== null) {
+      lastFocus.focus({ preventScroll: true });
+    }
+  });
+
+  input.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && input.value) {
+      event.preventDefault();
+      input.value = "";
+      apply();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "/" || event.ctrlKey || event.metaKey || event.altKey) return;
+    const el = document.activeElement;
+    const typing = el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" ||
+      el.tagName === "SELECT" || el.isContentEditable);
+    if (typing) return;
+    event.preventDefault();
+    input.focus();
+    input.select();
+  });
+
+  const params = new URLSearchParams(location.search);
+  const initialQ = params.get("q") || "";
+  const initialCat = params.get("cat") || "";
+  input.value = initialQ;
+  activeCat = CATS[initialCat] ? initialCat : "";
+  apply();
+})();
+</script>
+</body>
+</html>
